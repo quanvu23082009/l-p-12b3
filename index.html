@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Những bông hoa hướng dương tươi đẹp gửi đến cô Ngọc Anh - 12b32527.com</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+        .soft-sunflower-bg {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            background:
+                radial-gradient(circle at 12% 18%, rgba(255, 224, 130, 0.28), transparent 36%),
+                radial-gradient(circle at 88% 22%, rgba(248, 187, 208, 0.36), transparent 40%),
+                radial-gradient(circle at 78% 82%, rgba(144, 202, 249, 0.34), transparent 42%),
+                linear-gradient(135deg, #fce4ec 0%, #e3f2fd 50%, #f8bbd0 100%);
+        }
+        .gentle-flower {
+            position: absolute;
+            width: var(--size, 96px);
+            height: var(--size, 96px);
+            opacity: var(--op, 0.25);
+            filter: blur(0.2px) saturate(0.85);
+            transform: rotate(var(--rot, 0deg));
+        }
+        .gentle-flower-petal {
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            background: repeating-conic-gradient(
+                from 0deg,
+                rgba(255, 213, 79, 0.85) 0deg 15deg,
+                rgba(255, 241, 118, 0.85) 15deg 30deg
+            );
+            -webkit-mask-image: radial-gradient(circle, transparent 26%, #000 28%);
+            mask-image: radial-gradient(circle, transparent 26%, #000 28%);
+        }
+        .gentle-flower-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 34%;
+            height: 34%;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+            background: rgba(121, 85, 72, 0.72);
+        }
+        @keyframes letterPop {
+            0% { opacity: 0; transform: translateY(12px) scale(0.97); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .letter-card {
+            animation: letterPop 0.35s ease-out forwards;
+            background: linear-gradient(160deg, rgba(255, 250, 252, 0.96) 0%, rgba(240, 248, 255, 0.96) 100%);
+            border: 1.5px solid #f8bbd0;
+            box-shadow: 0 12px 28px rgba(236, 64, 122, 0.14);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 10px 30px rgba(100, 149, 237, 0.15);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #ec407a, #42a5f5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-gradient {
+            background: linear-gradient(90deg, #f48fb1, #64b5f6);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn-gradient:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(236, 64, 122, 0.3);
+        }
+        .framed-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform-origin: center center;
+            transition: transform 0.08s ease-out;
+            user-select: none;
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb { background: #f48fb1; border-radius: 10px; }
+    </style>
+</head>
+<body class="text-slate-700 pb-16">
+
+    <!-- Nền hoa hướng dương dịu nhẹ -->
+    <div class="soft-sunflower-bg" aria-hidden="true">
+        <div class="gentle-flower" style="top: 8%; left: 3%; --size: 110px; --op: 0.24; --rot: -12deg;">
+            <div class="gentle-flower-petal"></div>
+            <div class="gentle-flower-center"></div>
+        </div>
+        <div class="gentle-flower" style="top: 16%; right: 4%; --size: 86px; --op: 0.22; --rot: 18deg;">
+            <div class="gentle-flower-petal"></div>
+            <div class="gentle-flower-center"></div>
+        </div>
+        <div class="gentle-flower" style="bottom: 12%; left: 5%; --size: 96px; --op: 0.22; --rot: 8deg;">
+            <div class="gentle-flower-petal"></div>
+            <div class="gentle-flower-center"></div>
+        </div>
+        <div class="gentle-flower" style="bottom: 8%; right: 6%; --size: 116px; --op: 0.25; --rot: -16deg;">
+            <div class="gentle-flower-petal"></div>
+            <div class="gentle-flower-center"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 glass-card border-b border-pink-200 px-6 py-4 flex justify-between items-center gap-4">
+        <div>
+            <h1 class="text-lg sm:text-xl md:text-2xl font-bold gradient-text leading-snug">Những bông hoa hướng dương tươi đẹp gửi đến cô Ngọc Anh</h1>
+            <p class="text-xs sm:text-sm text-pink-500 font-semibold mt-0.5">từ những chú ong đáng yêu của 12b3</p>
+        </div>
+        <button id="adminBtn" onclick="toggleAdminModal()" class="px-4 py-2 rounded-full text-sm font-semibold border border-pink-300 text-pink-600 hover:bg-pink-50 transition shrink-0">
+            Đăng nhập Admin
+        </button>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 mt-8 space-y-10">
+
+        <!-- Khu vực 2 tấm ảnh trên cùng (Chỉ Admin mới sửa & canh chỉnh khung ảnh) -->
+        <section class="glass-card rounded-3xl p-6">
+            <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+                <div>
+                    <h2 class="text-lg font-bold text-blue-600">Khoảnh khắc kỷ niệm</h2>
+                    <p id="imageStatusText" class="text-xs text-slate-400">Đăng nhập Admin để thay đổi và canh chỉnh 2 bức ảnh</p>
+                </div>
+                <span id="adminBadge" class="hidden text-xs bg-pink-100 text-pink-600 px-3 py-1 rounded-full font-bold">
+                    Chế độ Admin: Đã bật
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Khung & điều khiển Ảnh 1 -->
+                <div class="space-y-3">
+                    <div class="relative group rounded-2xl overflow-hidden border-2 border-pink-200 aspect-video bg-pink-50 flex items-center justify-center">
+                        <img id="heroImg1" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80" alt="Ảnh kỷ niệm 1" class="framed-img">
+                        <label class="admin-only hidden absolute top-3 right-3 bg-black/55 hover:bg-black/75 text-white cursor-pointer px-3.5 py-1.5 rounded-full text-xs font-bold shadow transition">
+                            Đổi ảnh 1
+                            <input id="adminImgInput1" type="file" accept="image/*" class="hidden" onchange="updateAdminImage(event, 1)">
+                        </label>
+                    </div>
+                    <!-- Bảng canh chỉnh khung ảnh 1 (chỉ hiện khi bật Admin) -->
+                    <div class="admin-only hidden p-3.5 rounded-2xl bg-white/80 border border-pink-200 space-y-2.5 text-xs">
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-pink-600">Canh chỉnh khung ảnh 1</span>
+                            <button type="button" onclick="resetImageCrop(1)" class="px-2.5 py-1 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-semibold transition">
+                                Đặt lại khung
+                            </button>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <div>
+                                <div class="flex justify-between text-slate-600 mb-1">
+                                    <span>Thu phóng</span>
+                                    <span id="zoomVal1" class="font-bold text-pink-500">100%</span>
+                                </div>
+                                <input id="zoomSlider1" type="range" min="100" max="250" value="100" step="1" oninput="onCropSliderChange(1)" class="w-full accent-pink-500 cursor-pointer">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-slate-600 mb-1">
+                                    <span>Trái / Phải</span>
+                                    <span id="panXVal1" class="font-bold text-blue-500">0%</span>
+                                </div>
+                                <input id="panXSlider1" type="range" min="-50" max="50" value="0" step="1" oninput="onCropSliderChange(1)" class="w-full accent-blue-500 cursor-pointer">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-slate-600 mb-1">
+                                    <span>Lên / Xuống</span>
+                                    <span id="panYVal1" class="font-bold text-blue-500">0%</span>
+                                </div>
+                                <input id="panYSlider1" type="range" min="-50" max="50" value="0" step="1" oninput="onCropSliderChange(1)" class="w-full accent-blue-500 cursor-pointer">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Khung & điều khiển Ảnh 2 -->
+                <div class="space-y-3">
+                    <div class="relative group rounded-2xl overflow-hidden border-2 border-blue-200 aspect-video bg-blue-50 flex items-center justify-center">
+                        <img id="heroImg2" src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=80" alt="Ảnh kỷ niệm 2" class="framed-img">
+                        <label class="admin-only hidden absolute top-3 right-3 bg-black/55 hover:bg-black/75 text-white cursor-pointer px-3.5 py-1.5 rounded-full text-xs font-bold shadow transition">
+                            Đổi ảnh 2
+                            <input id="adminImgInput2" type="file" accept="image/*" class="hidden" onchange="updateAdminImage(event, 2)">
+                        </label>
+                    </div>
+                    <!-- Bảng canh chỉnh khung ảnh 2 (chỉ hiện khi bật Admin) -->
+                    <div class="admin-only hidden p-3.5 rounded-2xl bg-white/80 border border-blue-200 space-y-2.5 text-xs">
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-blue-600">Canh chỉnh khung ảnh 2</span>
+                            <button type="button" onclick="resetImageCrop(2)" class="px-2.5 py-1 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-semibold transition">
+                                Đặt lại khung
+                            </button>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <div>
+                                <div class="flex justify-between text-slate-600 mb-1">
+                                    <span>Thu phóng</span>
+                                    <span id="zoomVal2" class="font-bold text-pink-500">100%</span>
+                                </div>
+                                <input id="zoomSlider2" type="range" min="100" max="250" value="100" step="1" oninput="onCropSliderChange(2)" class="w-full accent-pink-500 cursor-pointer">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-slate-600 mb-1">
+                                    <span>Trái / Phải</span>
+                                    <span id="panXVal2" class="font-bold text-blue-500">0%</span>
+                                </div>
+                                <input id="panXSlider2" type="range" min="-50" max="50" value="0" step="1" oninput="onCropSliderChange(2)" class="w-full accent-blue-500 cursor-pointer">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-slate-600 mb-1">
+                                    <span>Lên / Xuống</span>
+                                    <span id="panYVal2" class="font-bold text-blue-500">0%</span>
+                                </div>
+                                <input id="panYSlider2" type="range" min="-50" max="50" value="0" step="1" oninput="onCropSliderChange(2)" class="w-full accent-blue-500 cursor-pointer">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form thêm file âm thanh / video -->
+        <section class="glass-card rounded-3xl p-6 md:p-8">
+            <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+                <h2 class="text-xl font-bold gradient-text">Gửi lời nhắn đến cô</h2>
+                <span id="uploadFeedback" class="text-xs font-semibold text-blue-500"></span>
+            </div>
+            <form id="uploadForm" class="grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
+                <div>
+                    <label class="block text-sm font-semibold text-pink-600 mb-1">Tên của bạn</label>
+                    <input type="text" id="senderName" required placeholder="Ví dụ: Minh Anh 12B3" class="w-full px-4 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-blue-300 bg-white/80">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-blue-600 mb-1">Thông điệp</label>
+                    <input type="text" id="senderMsg" required placeholder="Lời cảm ơn hoặc xin lỗi gửi cô..." class="w-full px-4 py-2.5 rounded-xl border border-blue-200 focus:outline-none focus:ring-2 focus:ring-pink-300 bg-white/80">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-600 mb-1">File âm thanh hoặc video</label>
+                    <input type="file" id="mediaFile" accept="audio/*,video/*" required class="w-full text-sm text-slate-500 file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-pink-100 file:text-pink-700 hover:file:bg-pink-200 cursor-pointer">
+                </div>
+                <div class="md:col-span-3 flex justify-end mt-2">
+                    <button id="saveMessageBtn" type="submit" class="btn-gradient text-white font-bold px-8 py-2.5 rounded-full shadow-md">
+                        Lưu lời nhắn
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Khu vực Lưu trữ file + Vòng quay Random bên cạnh -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- Cột trái: Danh sách file (7 cột) -->
+            <div class="lg:col-span-7 glass-card rounded-3xl p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="text-xl font-bold text-pink-600">Những lời cảm ơn và xin lỗi</h2>
+                    <span id="fileCount" class="text-xs font-bold bg-blue-100 text-blue-600 px-3 py-1 rounded-full">0 lời nhắn</span>
+                </div>
+                <div id="mediaList" class="space-y-4 max-h-[600px] overflow-y-auto pr-2">
+                    <p class="text-center text-slate-400 py-10">Chưa có lời nhắn nào. Hãy là người đầu tiên gửi tặng cô nhé!</p>
+                </div>
+            </div>
+
+            <!-- Cột phải: Vòng quay Random (5 cột) -->
+            <div class="lg:col-span-5 glass-card rounded-3xl p-6 flex flex-col items-center">
+                <h2 class="text-xl font-bold text-blue-600 mb-1">Vòng quay ngẫu nhiên</h2>
+                <p id="wheelStatus" class="text-xs text-slate-500 mb-4 text-center">Mỗi vòng sẽ không lặp lại file đã phát</p>
+
+                <div class="relative w-72 h-72 flex items-center justify-center mb-5">
+                    <div class="absolute -top-3 z-10 w-0 h-0 border-l-[12px] border-l-transparent border-r-[12px] border-r-transparent border-t-[22px] border-t-pink-500 drop-shadow"></div>
+                    <canvas id="wheelCanvas" width="300" height="300" class="w-full h-full rounded-full shadow-lg border-4 border-white"></canvas>
+                </div>
+
+                <div class="flex gap-3">
+                    <button id="spinBtn" onclick="openLetterBeforeSpin()" class="btn-gradient text-white font-bold px-8 py-2.5 rounded-full shadow-md disabled:opacity-50">
+                        Quay & Phát
+                    </button>
+                    <button onclick="resetWheelRound()" class="px-4 py-2.5 rounded-full text-sm font-semibold border border-blue-300 text-blue-600 hover:bg-blue-50 transition">
+                        Làm mới vòng
+                    </button>
+                </div>
+
+                <!-- Khu vực phát kết quả sau khi quay (cho file âm thanh / tóm tắt) -->
+                <div id="playerContainer" class="hidden w-full mt-6 p-4 rounded-2xl bg-gradient-to-r from-pink-50 to-blue-50 border border-pink-200">
+                    <p class="text-xs font-bold text-pink-500 uppercase tracking-wider mb-1">Đang phát ngẫu nhiên:</p>
+                    <h3 id="nowPlayingTitle" class="font-bold text-slate-800"></h3>
+                    <p id="nowPlayingMsg" class="text-sm text-slate-600 mb-3"></p>
+                    <div id="mediaPlayerSlot"></div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center mt-12 text-sm text-slate-500">
+        © 2026 <span class="font-bold text-pink-500">12b32527.com</span> — Những bông hoa hướng dương tươi đẹp gửi đến cô Ngọc Anh
+    </footer>
+
+    <!-- Khung phát video chính giữa màn hình & kích cỡ lớn -->
+    <div id="centerVideoModal" onclick="handleBackdropCloseVideo(event)" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4 md:p-8">
+        <div class="letter-card rounded-3xl p-5 md:p-7 w-full max-w-4xl flex flex-col items-center">
+            <div class="w-full flex justify-between items-start gap-4 mb-3">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-pink-500">Đang phát video</span>
+                    <h3 id="centerVideoTitle" class="text-lg md:text-2xl font-bold text-slate-800"></h3>
+                    <p id="centerVideoMsg" class="text-sm md:text-base text-slate-600"></p>
+                </div>
+                <button onclick="closeCenterVideoModal()" class="px-4 py-2 rounded-full text-sm font-bold bg-pink-100 text-pink-600 hover:bg-pink-200 transition shrink-0">
+                    Đóng
+                </button>
+            </div>
+            <div id="centerVideoSlot" class="w-full flex justify-center items-center bg-black rounded-2xl overflow-hidden shadow-xl"></div>
+        </div>
+    </div>
+
+    <!-- Modal Lá thư hiện lên trước khi quay vòng quay (Admin có quyền chỉnh sửa) -->
+    <div id="letterModal" class="hidden fixed inset-0 z-50 bg-black/45 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="letter-card rounded-3xl p-6 w-full max-w-md">
+            <div class="flex justify-between items-center pb-3 mb-4 border-b border-dashed border-pink-200">
+                <h3 class="text-lg font-bold gradient-text">Lá thư gửi đến cô</h3>
+                <button onclick="toggleLetterEdit()" class="admin-only hidden text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-600 hover:bg-blue-200 transition">
+                    Chỉnh sửa
+                </button>
+            </div>
+
+            <div id="letterViewBox" class="mb-5">
+                <h4 id="letterTitleView" class="font-bold text-pink-600 text-base mb-2"></h4>
+                <p id="letterBodyView" class="text-sm text-slate-700 leading-relaxed whitespace-pre-line"></p>
+            </div>
+
+            <div id="letterEditBox" class="hidden space-y-3 mb-5">
+                <div>
+                    <label class="block text-xs font-bold text-pink-600 mb-1">Tiêu đề lá thư</label>
+                    <input type="text" id="letterTitleInput" class="w-full px-3 py-2 text-sm rounded-xl border border-pink-200 bg-white">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-blue-600 mb-1">Nội dung lá thư</label>
+                    <textarea id="letterBodyInput" rows="4" class="w-full px-3 py-2 text-sm rounded-xl border border-blue-200 bg-white"></textarea>
+                </div>
+                <div class="flex justify-end gap-2">
+                    <button onclick="cancelLetterEdit()" class="px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-500 hover:bg-slate-100">Hủy</button>
+                    <button onclick="saveLetterContent()" class="btn-gradient text-white px-4 py-1.5 rounded-xl text-xs font-bold">Lưu lá thư</button>
+                </div>
+            </div>
+
+            <div class="flex justify-end gap-2">
+                <button onclick="closeLetterModal()" class="px-4 py-2 rounded-full text-sm font-semibold text-slate-500 hover:bg-slate-100">Đóng</button>
+                <button onclick="startSpinFromLetter()" class="btn-gradient text-white px-6 py-2 rounded-full text-sm font-bold shadow">
+                    Bắt đầu quay vòng quay
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal đăng nhập Admin -->
+    <div id="adminModal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl p-6 w-full max-w-sm shadow-2xl">
+            <h3 class="text-lg font-bold text-pink-600 mb-2">Xác thực Admin</h3>
+            <p class="text-xs text-slate-500 mb-4">Nhập mật khẩu để mở quyền quản trị (chỉ Admin mới biết mật khẩu).</p>
+            <input type="password" id="adminPassword" placeholder="Nhập mật khẩu..." class="w-full px-4 py-2 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-pink-400 mb-4">
+            <div class="flex justify-end gap-2">
+                <button onclick="closeAdminModal()" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-500 hover:bg-slate-100">Hủy</button>
+                <button onclick="loginAdmin()" class="btn-gradient text-white px-5 py-2 rounded-xl text-sm font-bold">Xác nhận</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ============================================================
+        // CẤU HÌNH HỆ THỐNG & INDEXEDDB
+        // ============================================================
+        const ADMIN_PASS = "12b32527";
+        const DB_NAME = "Flowers12B3_DB_V3";
+        const DB_VERSION = 1;
+        let db = null;
+        let isAdmin = false;
+        let allItems = [];
+        let playedIds = JSON.parse(localStorage.getItem("playedIds_12b3")) || [];
+        let currentRotation = 0;
+        let isSpinning = false;
+
+        // Trạng thái canh chỉnh khung cho 2 bức ảnh
+        let imageCropState = {
+            1: { scale: 100, posX: 0, posY: 0, dataUrl: null, type: null },
+            2: { scale: 100, posX: 0, posY: 0, dataUrl: null, type: null }
+        };
+
+        let letterData = JSON.parse(localStorage.getItem("letterData_12b3")) || {
+            title: "Gửi cô Ngọc Anh thương mến,",
+            body: "Cảm ơn cô đã luôn đồng hành, kiên nhẫn và yêu thương tập thể 12B3.\nHãy cùng bấm quay để lắng nghe một lời nhắn bất ngờ từ những chú ong đáng yêu của 12B3 nhé!"
+        };
+
+        function initDB() {
+            return new Promise((resolve, reject) => {
+                if (db) return resolve(db);
+                const request = indexedDB.open(DB_NAME, DB_VERSION);
+
+                request.onupgradeneeded = (e) => {
+                    const database = e.target.result;
+                    if (!database.objectStoreNames.contains("media")) {
+                        database.createObjectStore("media", { keyPath: "id", autoIncrement: true });
+                    }
+                    if (!database.objectStoreNames.contains("images")) {
+                        database.createObjectStore("images", { keyPath: "id" });
+                    }
+                };
+
+                request.onsuccess = (e) => {
+                    db = e.target.result;
+                    resolve(db);
+                };
+
+                request.onerror = (e) => {
+                    console.error("Lỗi mở IndexedDB:", e.target.error);
+                    reject(e.target.error || new Error("Không thể mở IndexedDB"));
+                };
+            });
+        }
+
+        function fileToDataURL(file) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = () => resolve(reader.result);
+                reader.onerror = () => reject(new Error("Không thể đọc dữ liệu file"));
+                reader.readAsDataURL(file);
+            });
+        }
+
+        function putRecord(storeName, value) {
+            return new Promise(async (resolve, reject) => {
+                try {
+                    const database = await initDB();
+                    const tx = database.transaction(storeName, "readwrite");
+                    const store = tx.objectStore(storeName);
+                    const req = store.put(value);
+
+                    req.onsuccess = () => resolve(req.result);
+                    req.onerror = () => reject(req.error || new Error("Lỗi ghi dữ liệu vào kho lưu trữ"));
+                    tx.onabort = () => reject(tx.error || new Error("Giao dịch lưu bị hủy (có thể do hết dung lượng)"));
+                } catch (err) {
+                    reject(err);
+                }
+            });
+        }
+
+        function addRecord(storeName, value) {
+            return new Promise(async (resolve, reject) => {
+                try {
+                    const database = await initDB();
+                    const tx = database.transaction(storeName, "readwrite");
+                    const store = tx.objectStore(storeName);
+                    const req = store.add(value);
+
+                    req.onsuccess = () => resolve(req.result);
+                    req.onerror = () => reject(req.error || new Error("Lỗi thêm dữ liệu mới"));
+                    tx.onabort = () => reject(tx.error || new Error("Giao dịch thêm bị hủy (có thể do file quá lớn)"));
+                } catch (err) {
+                    reject(err);
+                }
+            });
+        }
+
+        function getAllRecords(storeName) {
+            return new Promise(async (resolve, reject) => {
+                try {
+                    const database = await initDB();
+                    const tx = database.transaction(storeName, "readonly");
+                    const store = tx.objectStore(storeName);
+                    const req = store.getAll();
+
+                    req.onsuccess = () => resolve(req.result || []);
+                    req.onerror = () => reject(req.error || new Error("Lỗi đọc dữ liệu"));
+                } catch (err) {
+                    reject(err);
+                }
+            });
+        }
+
+        function deleteRecord(storeName, key) {
+            return new Promise(async (resolve, reject) => {
+                try {
+                    const database = await initDB();
+                    const tx = database.transaction(storeName, "readwrite");
+                    const store = tx.objectStore(storeName);
+                    const req = store.delete(key);
+
+                    req.onsuccess = () => resolve();
+                    req.onerror = () => reject(req.error || new Error("Lỗi xóa dữ liệu"));
+                } catch (err) {
+                    reject(err);
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", async () => {
+            try {
+                await initDB();
+                await loadAdminImages();
+                await loadMediaList();
+            } catch (err) {
+                console.error(err);
+                document.getElementById("uploadFeedback").textContent = "Cảnh báo: Trình duyệt chặn lưu trữ cục bộ.";
+            }
+        });
+
+        // ============================================================
+        // PHÂN QUYỀN ADMIN & CANH CHỈNH KHUNG 2 TẤM ẢNH
+        // ============================================================
+        function toggleAdminModal() {
+            if (isAdmin) {
+                isAdmin = false;
+                cancelLetterEdit();
+                updateAdminUI();
+            } else {
+                document.getElementById("adminModal").classList.remove("hidden");
+                document.getElementById("adminPassword").focus();
+            }
+        }
+        function closeAdminModal() {
+            document.getElementById("adminModal").classList.add("hidden");
+            document.getElementById("adminPassword").value = "";
+        }
+        function loginAdmin() {
+            const pass = document.getElementById("adminPassword").value;
+            if (pass === ADMIN_PASS) {
+                isAdmin = true;
+                closeAdminModal();
+                updateAdminUI();
+            } else {
+                alert("Mật khẩu Admin không đúng!");
+            }
+        }
+        function updateAdminUI() {
+            const adminBtn = document.getElementById("adminBtn");
+            const adminBadge = document.getElementById("adminBadge");
+            const imgStatusText = document.getElementById("imageStatusText");
+            const overlays = document.querySelectorAll(".admin-only");
+
+            if (isAdmin) {
+                adminBtn.textContent = "Đăng xuất Admin";
+                adminBadge.classList.remove("hidden");
+                imgStatusText.textContent = "Đổi ảnh và dùng thanh trượt Thu phóng / Trái-Phải / Lên-Xuống để canh khung";
+                overlays.forEach(el => el.classList.remove("hidden"));
+            } else {
+                adminBtn.textContent = "Đăng nhập Admin";
+                adminBadge.classList.add("hidden");
+                imgStatusText.textContent = "Đăng nhập Admin để thay đổi và canh chỉnh 2 bức ảnh";
+                overlays.forEach(el => el.classList.add("hidden"));
+            }
+            renderMediaList();
+        }
+
+        function applyCropToDOM(imgNum) {
+            const state = imageCropState[imgNum];
+            const imgEl = document.getElementById(`heroImg${imgNum}`);
+            const zoomSlider = document.getElementById(`zoomSlider${imgNum}`);
+            const panXSlider = document.getElementById(`panXSlider${imgNum}`);
+            const panYSlider = document.getElementById(`panYSlider${imgNum}`);
+            const zoomVal = document.getElementById(`zoomVal${imgNum}`);
+            const panXVal = document.getElementById(`panXVal${imgNum}`);
+            const panYVal = document.getElementById(`panYVal${imgNum}`);
+
+            if (zoomSlider) zoomSlider.value = state.scale;
+            if (panXSlider) panXSlider.value = state.posX;
+            if (panYSlider) panYSlider.value = state.posY;
+            if (zoomVal) zoomVal.textContent = `${state.scale}%`;
+            if (panXVal) panXVal.textContent = `${state.posX}%`;
+            if (panYVal) panYVal.textContent = `${state.posY}%`;
+
+            if (imgEl) {
+                const zoomFactor = state.scale / 100;
+                imgEl.style.transform = `translate(${state.posX}%, ${state.posY}%) scale(${zoomFactor})`;
+            }
+        }
+
+        async function persistImageState(imgNum) {
+            const state = imageCropState[imgNum];
+            const imgEl = document.getElementById(`heroImg${imgNum}`);
+            const currentSrc = state.dataUrl || (imgEl ? imgEl.src : null);
+            if (!currentSrc) return;
+
+            try {
+                await putRecord("images", {
+                    id: imgNum,
+                    dataUrl: state.dataUrl || null,
+                    type: state.type || null,
+                    scale: state.scale,
+                    posX: state.posX,
+                    posY: state.posY,
+                    updatedAt: new Date().toLocaleString("vi-VN")
+                });
+            } catch (err) {
+                console.error("Lỗi lưu thông số khung ảnh:", err);
+            }
+        }
+
+        async function onCropSliderChange(imgNum) {
+            if (!isAdmin) return;
+            const scale = Number(document.getElementById(`zoomSlider${imgNum}`).value);
+            const posX = Number(document.getElementById(`panXSlider${imgNum}`).value);
+            const posY = Number(document.getElementById(`panYSlider${imgNum}`).value);
+
+            imageCropState[imgNum].scale = scale;
+            imageCropState[imgNum].posX = posX;
+            imageCropState[imgNum].posY = posY;
+
+            applyCropToDOM(imgNum);
+            await persistImageState(imgNum);
+        }
+
+        async function resetImageCrop(imgNum) {
+            if (!isAdmin) return;
+            imageCropState[imgNum].scale = 100;
+            imageCropState[imgNum].posX = 0;
+            imageCropState[imgNum].posY = 0;
+            applyCropToDOM(imgNum);
+            await persistImageState(imgNum);
+        }
+
+        async function updateAdminImage(event, imgNum) {
+            if (!isAdmin) {
+                alert("Vui lòng đăng nhập Admin trước khi đổi ảnh!");
+                return;
+            }
+            const inputEl = event.target;
+            const file = inputEl.files && inputEl.files[0];
+            if (!file) return;
+
+            if (!file.type.startsWith("image/")) {
+                alert("Vui lòng chọn đúng file hình ảnh!");
+                inputEl.value = "";
+                return;
+            }
+
+            try {
+                document.getElementById("imageStatusText").textContent = `Đang lưu ảnh ${imgNum}...`;
+                const dataUrl = await fileToDataURL(file);
+
+                imageCropState[imgNum] = {
+                    scale: 100,
+                    posX: 0,
+                    posY: 0,
+                    dataUrl: dataUrl,
+                    type: file.type
+                };
+
+                document.getElementById(`heroImg${imgNum}`).src = dataUrl;
+                applyCropToDOM(imgNum);
+                await persistImageState(imgNum);
+
+                document.getElementById("imageStatusText").textContent = `Đã cập nhật ảnh ${imgNum} thành công! Bạn có thể canh chỉnh khung ngay bên dưới.`;
+            } catch (err) {
+                console.error("Lỗi lưu ảnh:", err);
+                alert("Không thể lưu ảnh: " + err.message);
+                document.getElementById("imageStatusText").textContent = "Lưu ảnh thất bại (file có thể quá lớn).";
+            } finally {
+                inputEl.value = "";
+            }
+        }
+
+        async function loadAdminImages() {
+            try {
+                const imgs = await getAllRecords("images");
+                imgs.forEach(item => {
+                    if (item && (item.id === 1 || item.id === 2)) {
+                        imageCropState[item.id] = {
+                            scale: typeof item.scale === "number" ? item.scale : 100,
+                            posX: typeof item.posX === "number" ? item.posX : 0,
+                            posY: typeof item.posY === "number" ? item.posY : 0,
+                            dataUrl: item.dataUrl || null,
+                            type: item.type || null
+                        };
+                        if (item.dataUrl) {
+                            const imgEl = document.getElementById(`heroImg${item.id}`);
+                            if (imgEl) imgEl.src = item.dataUrl;
+                        }
+                        applyCropToDOM(item.id);
+                    }
+                });
+            } catch (err) {
+                console.error("Lỗi tải ảnh Admin:", err);
+            }
+        }
+
+        // ============================================================
+        // LÁ THƯ TRƯỚC VÒNG QUAY (ADMIN CHỈNH SỬA ĐƯỢC)
+        // ============================================================
+        function openLetterBeforeSpin() {
+            if (isSpinning) return;
+            if (allItems.length === 0) {
+                alert("Chưa có lời nhắn nào để quay!");
+                return;
+            }
+            document.getElementById("letterTitleView").textContent = letterData.title;
+            document.getElementById("letterBodyView").textContent = letterData.body;
+            cancelLetterEdit();
+            document.getElementById("letterModal").classList.remove("hidden");
+            updateAdminUI();
+        }
+        function closeLetterModal() {
+            document.getElementById("letterModal").classList.add("hidden");
+        }
+        function toggleLetterEdit() {
+            if (!isAdmin) return;
+            document.getElementById("letterTitleInput").value = letterData.title;
+            document.getElementById("letterBodyInput").value = letterData.body;
+            document.getElementById("letterViewBox").classList.add("hidden");
+            document.getElementById("letterEditBox").classList.remove("hidden");
+        }
+        function cancelLetterEdit() {
+            document.getElementById("letterEditBox").classList.add("hidden");
+            document.getElementById("letterViewBox").classList.remove("hidden");
+        }
+        function saveLetterContent() {
+            if (!isAdmin) return;
+            const newTitle = document.getElementById("letterTitleInput").value.trim();
+            const newBody = document.getElementById("letterBodyInput").value.trim();
+            if (!newTitle || !newBody) {
+                alert("Tiêu đề và nội dung lá thư không được để trống!");
+                return;
+            }
+            letterData = { title: newTitle, body: newBody };
+            localStorage.setItem("letterData_12b3", JSON.stringify(letterData));
+            document.getElementById("letterTitleView").textContent = letterData.title;
+            document.getElementById("letterBodyView").textContent = letterData.body;
+            cancelLetterEdit();
+        }
+        function startSpinFromLetter() {
+            closeLetterModal();
+            spinWheel();
+        }
+
+        // ============================================================
+        // PHÁT VIDEO CHÍNH GIỮA MÀN HÌNH & KÍCH CỠ LỚN
+        // ============================================================
+        function openCenterVideo(item) {
+            const modal = document.getElementById("centerVideoModal");
+            const slot = document.getElementById("centerVideoSlot");
+            document.getElementById("centerVideoTitle").textContent = item.name;
+            document.getElementById("centerVideoMsg").textContent = item.msg;
+
+            slot.innerHTML = `
+                <video id="centerVideoPlayer" src="${item.mediaSrc}" controls autoplay class="w-full max-h-[75vh] object-contain"></video>
+            `;
+            modal.classList.remove("hidden");
+
+            const videoEl = document.getElementById("centerVideoPlayer");
+            videoEl.onended = () => {
+                renderMediaList();
+                drawWheel();
+            };
+        }
+
+        function closeCenterVideoModal() {
+            const modal = document.getElementById("centerVideoModal");
+            const videoEl = document.getElementById("centerVideoPlayer");
+            if (videoEl) {
+                videoEl.pause();
+                videoEl.src = "";
+            }
+            document.getElementById("centerVideoSlot").innerHTML = "";
+            modal.classList.add("hidden");
+            renderMediaList();
+            drawWheel();
+        }
+
+        function handleBackdropCloseVideo(event) {
+            if (event.target.id === "centerVideoModal") {
+                closeCenterVideoModal();
+            }
+        }
+
+        // ============================================================
+        // THÊM, HIỂN THỊ & XÓA FILE LỜI NHẮN
+        // ============================================================
+        document.getElementById("uploadForm").addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const submitBtn = document.getElementById("saveMessageBtn");
+            const feedbackEl = document.getElementById("uploadFeedback");
+            const nameInput = document.getElementById("senderName");
+            const msgInput = document.getElementById("senderMsg");
+            const fileInput = document.getElementById("mediaFile");
+
+            const name = nameInput.value.trim();
+            const msg = msgInput.value.trim();
+            const file = fileInput.files && fileInput.files[0];
+
+            if (!name || !msg || !file) {
+                alert("Vui lòng nhập đầy đủ Tên, Thông điệp và chọn file âm thanh/video!");
+                return;
+            }
+
+            try {
+                submitBtn.disabled = true;
+                submitBtn.textContent = "Đang lưu...";
+                feedbackEl.textContent = "Đang đọc và lưu file vào bộ nhớ...";
+
+                const dataUrl = await fileToDataURL(file);
+                const lowerName = file.name.toLowerCase();
+                const detectedType = file.type || (
+                    lowerName.endsWith(".mp4") || lowerName.endsWith(".mov") || lowerName.endsWith(".webm")
+                        ? "video/mp4"
+                        : "audio/mpeg"
+                );
+
+                const record = {
+                    name: name,
+                    msg: msg,
+                    fileType: detectedType,
+                    fileName: file.name,
+                    dataUrl: dataUrl,
+                    createdAt: new Date().toLocaleString("vi-VN")
+                };
+
+                await addRecord("media", record);
+
+                document.getElementById("uploadForm").reset();
+                feedbackEl.textContent = "Đã lưu lời nhắn thành công!";
+                await loadMediaList();
+            } catch (err) {
+                console.error("Lỗi lưu lời nhắn:", err);
+                feedbackEl.textContent = "Lưu thất bại!";
+                alert("Không thể lưu lời nhắn: " + err.message + ". Nếu file quá nặng, hãy thử file nhỏ hơn.");
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = "Lưu lời nhắn";
+            }
+        });
+
+        async function deleteMediaItem(id, senderName) {
+            if (!isAdmin) {
+                alert("Chỉ Admin mới có quyền xóa lời nhắn!");
+                return;
+            }
+            const ok = confirm(`Bạn có chắc muốn xóa lời nhắn và file của "${senderName}" không?`);
+            if (!ok) return;
+
+            try {
+                await deleteRecord("media", id);
+                playedIds = playedIds.filter(pid => pid !== id);
+                localStorage.setItem("playedIds_12b3", JSON.stringify(playedIds));
+                await loadMediaList();
+            } catch (err) {
+                alert("Không thể xóa lời nhắn: " + err.message);
+            }
+        }
+
+        async function loadMediaList() {
+            try {
+                const rows = await getAllRecords("media");
+                allItems = rows
+                    .map(item => {
+                        let mediaSrc = item.dataUrl || "";
+                        if (!mediaSrc && item.buffer) {
+                            const blob = new Blob([item.buffer], { type: item.fileType || "audio/mpeg" });
+                            mediaSrc = URL.createObjectURL(blob);
+                        } else if (!mediaSrc && item.blob) {
+                            mediaSrc = URL.createObjectURL(item.blob);
+                        }
+                        return { ...item, mediaSrc };
+                    })
+                    .filter(item => Boolean(item.mediaSrc))
+                    .reverse();
+
+                renderMediaList();
+                drawWheel();
+            } catch (err) {
+                console.error("Lỗi tải danh sách lời nhắn:", err);
+            }
+        }
+
+        function renderMediaList() {
+            const listEl = document.getElementById("mediaList");
+            if (!listEl) return;
+            document.getElementById("fileCount").textContent = `${allItems.length} lời nhắn`;
+
+            if (allItems.length === 0) {
+                listEl.innerHTML = `<p class="text-center text-slate-400 py-10">Chưa có lời nhắn nào. Hãy là người đầu tiên gửi tặng cô nhé!</p>`;
+                return;
+            }
+
+            listEl.innerHTML = allItems.map(item => {
+                const isVideo = (item.fileType || "").startsWith("video");
+                const isPlayed = playedIds.includes(item.id);
+                const safeName = escapeHtml(item.name);
+                const jsSafeName = item.name.replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+                return `
+                    <div class="p-4 rounded-2xl bg-white/90 border ${isPlayed ? 'border-slate-200 opacity-75' : 'border-pink-200'} shadow-sm">
+                        <div class="flex justify-between items-start gap-2 mb-2">
+                            <div>
+                                <h3 class="font-bold text-slate-800">${safeName}</h3>
+                                <p class="text-sm text-slate-600">${escapeHtml(item.msg)}</p>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0">
+                                <span class="text-[11px] px-2.5 py-0.5 rounded-full font-semibold ${isPlayed ? 'bg-slate-200 text-slate-600' : 'bg-pink-100 text-pink-600'}">
+                                    ${isPlayed ? 'Đã quay' : 'Chưa quay'}
+                                </span>
+                                ${isAdmin ? `
+                                    <button type="button" onclick="deleteMediaItem(${item.id}, '${jsSafeName}')" class="text-[11px] px-2.5 py-0.5 rounded-full font-bold bg-rose-100 text-rose-600 hover:bg-rose-200 transition">
+                                        Xóa
+                                    </button>
+                                ` : ''}
+                            </div>
+                        </div>
+                        ${isVideo
+                            ? `<button type="button" onclick="openCenterVideoById(${item.id})" class="mt-2 px-4 py-2 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-pink-400 to-blue-400 hover:opacity-95 shadow-sm transition">
+                                   Phát video phóng to giữa màn hình
+                               </button>`
+                            : `<audio src="${item.mediaSrc}" controls class="w-full mt-2"></audio>`
+                        }
+                        <p class="text-[11px] text-slate-400 mt-2 text-right">${item.createdAt}</p>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        function openCenterVideoById(id) {
+            const found = allItems.find(x => x.id === id);
+            if (found) openCenterVideo(found);
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement("div");
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // ============================================================
+        // VÒNG QUAY NGẪU NHIÊN (LOẠI TRỪ & TỰ ĐỘNG LÀM MỚI)
+        // ============================================================
+        function getRemainingItems() {
+            return allItems.filter(item => !playedIds.includes(item.id));
+        }
+
+        function drawWheel() {
+            const canvas = document.getElementById("wheelCanvas");
+            const ctx = canvas.getContext("2d");
+            const cx = canvas.width / 2;
+            const cy = canvas.height / 2;
+            const r = cx - 5;
+
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            const remaining = getRemainingItems();
+
+            const statusEl = document.getElementById("wheelStatus");
+            if (allItems.length === 0) {
+                statusEl.textContent = "Hãy thêm file để bắt đầu vòng quay";
+                ctx.fillStyle = "#fce4ec";
+                ctx.beginPath();
+                ctx.arc(cx, cy, r, 0, Math.PI * 2);
+                ctx.fill();
+                return;
+            } else if (remaining.length === 0) {
+                statusEl.textContent = "Đã hết vòng! Bấm 'Quay & Phát' để làm mới vòng mới.";
+                ctx.fillStyle = "#e3f2fd";
+                ctx.beginPath();
+                ctx.arc(cx, cy, r, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillStyle = "#42a5f5";
+                ctx.font = "bold 16px Quicksand";
+                ctx.textAlign = "center";
+                ctx.fillText("Hết vòng - Sẵn sàng làm mới!", cx, cy);
+                return;
+            }
+
+            statusEl.textContent = `Còn lại ${remaining.length}/${allItems.length} file trong vòng này`;
+
+            const sliceAngle = (Math.PI * 2) / remaining.length;
+            const colors = ["#f8bbd0", "#bbdefb", "#f48fb1", "#90caf9", "#fce4ec", "#e3f2fd"];
+
+            remaining.forEach((item, i) => {
+                const start = currentRotation + i * sliceAngle;
+                const end = start + sliceAngle;
+
+                ctx.beginPath();
+                ctx.moveTo(cx, cy);
+                ctx.arc(cx, cy, r, start, end);
+                ctx.closePath();
+                ctx.fillStyle = colors[i % colors.length];
+                ctx.fill();
+                ctx.strokeStyle = "#ffffff";
+                ctx.lineWidth = 2;
+                ctx.stroke();
+
+                ctx.save();
+                ctx.translate(cx, cy);
+                ctx.rotate(start + sliceAngle / 2);
+                ctx.textAlign = "right";
+                ctx.fillStyle = "#334155";
+                ctx.font = "bold 13px Quicksand";
+                const label = item.name.length > 12 ? item.name.slice(0, 12) + "…" : item.name;
+                ctx.fillText(label, r - 18, 5);
+                ctx.restore();
+            });
+        }
+
+        function spinWheel() {
+            if (isSpinning || allItems.length === 0) return;
+
+            let remaining = getRemainingItems();
+            if (remaining.length === 0) {
+                resetWheelRound();
+                remaining = getRemainingItems();
+            }
+
+            isSpinning = true;
+            document.getElementById("spinBtn").disabled = true;
+
+            const chosenIndex = Math.floor(Math.random() * remaining.length);
+            const sliceAngle = (Math.PI * 2) / remaining.length;
+            const targetAngle = -Math.PI / 2 - (chosenIndex * sliceAngle + sliceAngle / 2);
+            const totalSpin = (Math.PI * 2 * 5) + (targetAngle - (currentRotation % (Math.PI * 2)));
+
+            const duration = 3500;
+            const startTime = performance.now();
+            const startRot = currentRotation;
+
+            function animate(now) {
+                const elapsed = now - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const ease = 1 - Math.pow(1 - progress, 3);
+                currentRotation = startRot + totalSpin * ease;
+                drawWheel();
+
+                if (progress < 1) {
+                    requestAnimationFrame(animate);
+                } else {
+                    isSpinning = false;
+                    document.getElementById("spinBtn").disabled = false;
+                    playSelectedItem(remaining[chosenIndex]);
+                }
+            }
+            requestAnimationFrame(animate);
+        }
+
+        function playSelectedItem(item) {
+            if (!playedIds.includes(item.id)) {
+                playedIds.push(item.id);
+                localStorage.setItem("playedIds_12b3", JSON.stringify(playedIds));
+            }
+
+            const isVideo = (item.fileType || "").startsWith("video");
+
+            if (isVideo) {
+                openCenterVideo(item);
+            } else {
+                const playerContainer = document.getElementById("playerContainer");
+                const slot = document.getElementById("mediaPlayerSlot");
+                playerContainer.classList.remove("hidden");
+                document.getElementById("nowPlayingTitle").textContent = item.name;
+                document.getElementById("nowPlayingMsg").textContent = item.msg;
+                slot.innerHTML = `<audio id="activePlayer" src="${item.mediaSrc}" controls autoplay class="w-full"></audio>`;
+                const activePlayer = document.getElementById("activePlayer");
+                activePlayer.onended = () => {
+                    renderMediaList();
+                    drawWheel();
+                };
+            }
+
+            renderMediaList();
+            drawWheel();
+        }
+
+        function resetWheelRound() {
+            playedIds = [];
+            localStorage.setItem("playedIds_12b3", JSON.stringify(playedIds));
+            renderMediaList();
+            drawWheel();
+        }
+    </script>
+</body>
+</html>
